@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "selection": {
+    "rule": "One seed-42 checkpoint per dataset, ranked by highest test mAP50-95 using the corrected training-source evaluator.",
+    "source_report": "reports/full_test_seed42_checkpoint_matrix_training_source_iou05_recttrue_v3/full_matrix_results.csv",
+    "tiny_person_protocol": "TinyBenchmark-ignore-uncertain-merged-v2-iou-index-fixed; 17,693 test windows merged to 786 original test images."
+  },
+  "models": [
+    {
+      "dataset": "levir_ship",
+      "case": "baseline_gap_factorized_k15_rgb_contrast_input_p2p3p4",
+      "run_tag": "p2p3p4_notebook1_3cases_3datasets_42_43",
+      "seed": "seed_42",
+      "checkpoint_sha256": "321c55f30177fac16223b045bf14f03708a928cab987173e59945eb3e276e35c",
+      "test_ap50": 0.8139270725486717,
+      "test_map50_95": 0.32549458500443296,
+      "test_ap75": 0.14016998559726462,
+      "test_ap50_small": 0.8137700584979227,
+      "image_size": 512,
+      "test_images": 788
+    },
+    {
+      "dataset": "tinyperson",
+      "case": "baseline_gap_factorized_k15_rgb_contrast_p2p3p4_guidance_ftsc_f5_p2p3p4",
+      "run_tag": "baseline_guidance_ftsc_f5_tinyperson_musgd_mosaic",
+      "seed": "seed_42",
+      "checkpoint_sha256": "d56220dc33204cfd735fa30717ba8e60c6ca63c67f8125e3e8874d9c79d21c9d",
+      "test_ap50": 0.568071748027133,
+      "test_map50_95": 0.21185556804146508,
+      "test_ap75": 0.10582243644203917,
+      "test_ap50_small": 0.5702212711215026,
+      "image_size": 640,
+      "test_windows": 17693,
+      "merged_test_images": 786
+    },
+    {
+      "dataset": "varroa",
+      "case": "baseline_gap_factorized_k15_rgb_contrast_p2p3p4_guidance_ftsc_f5_p2p3p4",
+      "run_tag": "explicit_cues_contrast_ftsc_f5",
+      "seed": "seed_42",
+      "checkpoint_sha256": "f889072a0b5d3155bfed3d1acddfe4658cbd48ab58c3641dae1681dd1c6274b4",
+      "test_ap50": 0.9012935724543676,
+      "test_map50_95": 0.33429404604461277,
+      "test_ap75": 0.10835683135349983,
+      "test_ap50_small": 0.8720220691143703,
+      "image_size": 640,
+      "test_images": 592
+    }
+  ]
+}

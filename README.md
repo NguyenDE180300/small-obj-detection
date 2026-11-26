@@ -2,6 +2,9 @@
 
 The Jetson Orin FastAPI inference service and workstation deployment script are
 documented in [`inference_bundle/jetson_api/README.md`](inference_bundle/jetson_api/README.md).
+The workstation inference UI, ONNX dataset router, manual dataset override, and
+automatic large-image tiling are documented in
+[`inference_bundle/WORKSTATION_UI.md`](inference_bundle/WORKSTATION_UI.md).
 
 Nền thực nghiệm dùng YOLOv8n-P2 với YAML `yolov8n_p2_levir_baseline.yaml`,
 `Detect` chuẩn và pretrained transfer qua `model.load(..., smart_transfer=True)`:

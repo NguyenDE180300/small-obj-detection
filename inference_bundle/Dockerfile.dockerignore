@@ -1,0 +1,11 @@
+*
+!inference_bundle/
+!inference_bundle/*.py
+!inference_bundle/classifier_router_squeezenet_trimmed_128_v1_cuda.onnx
+!inference_bundle/requirements.txt
+!inference_bundle/jetson_api/
+!ultralytics/
+!ultralytics/**
+!inference_bundle/jetson_api/Logo_Trường_Đại_học_FPT.svg.webp
+**/__pycache__/
+**/*.pyc
